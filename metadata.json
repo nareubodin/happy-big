@@ -1,0 +1,6 @@
+{
+  "name": "Minimal Static Vite App",
+  "description": "A minimal empty static Vite HTML application with index.html, styles.css, and main.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
